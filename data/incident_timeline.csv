@@ -1,0 +1,24 @@
+key,day,time,phase,event,technique
+access,-3,22:14,Attack,Attacker exploits an unpatched file-upload flaw on web server SEV-WEB-01 and plants a web shell,T1190 / T1505.003
+creds,-2,01:30,Attack,Service account credentials are dumped from server memory,T1003.001
+lateral,-1,23:50,Attack,Remote Desktop movement to database server SEV-DB-01 and file server SEV-FILE-01 with the stolen account,T1021.001 / T1078
+exfil,0,00:40,Attack,About 2.1 GB of applicant data is archived and uploaded to an external host,T1560 / T1567
+backup,0,02:05,Attack,Online backup catalogue is deleted; the offline copy is not reachable,T1490
+encrypt,0,02:20,Attack,Encryption of database exports and document store begins,T1486
+detect,0,02:27,Detection,EDR raises a mass-file-modification alert on SEV-FILE-01,
+ack,0,02:41,Detection,On-duty SOC analyst acknowledges and starts triage,
+declare,0,02:55,Detection,Incident Commander declares SEV-1 and activates the CSIRT,
+isolate,0,03:10,Containment,Application and database VLANs are isolated at the core firewall,
+contain,0,03:35,Containment,Compromised accounts disabled and outbound traffic blocked; spread stops,
+note,0,04:30,Containment,Ransom note reviewed; decision recorded not to engage or pay,
+images,0,06:00,Containment,Memory and disk images captured with chain-of-custody forms,
+certin,0,07:45,Notification,Initial incident report sent to CERT-In,
+advisory,0,09:00,Notification,Citizen advisory published; helpline and assisted counters opened,
+rootcause,0,14:00,Eradication,Entry point and web shell identified from web and EDR logs,
+police,0,16:00,Notification,Complaint filed with the cyber crime police unit,
+eradicate,1,18:00,Eradication,Flaw patched; web shells and persistence removed; all privileged credentials reset,
+restore,2,10:00,Recovery,Database restored on rebuilt hosts from the offline backup taken on Day -1 at 18:00,
+tier1,2,20:00,Recovery,Priority services (certificate applications and status tracking) reopen,
+full,4,18:00,Recovery,All portal services restored after validation,
+close,7,18:00,Post-incident,Heightened monitoring ends with no sign of re-entry,
+pir,14,11:00,Post-incident,Post-incident review held,

@@ -1,0 +1,74 @@
+[
+ {
+  "name": "Attacker dwell time before detection",
+  "minutes": 3133,
+  "target": 1440,
+  "actual_s": "52 h 13 min",
+  "target_s": "24 h 00 min",
+  "met": false
+ },
+ {
+  "name": "Detection after encryption began",
+  "minutes": 7,
+  "target": 15,
+  "actual_s": "7 min",
+  "target_s": "15 min",
+  "met": true
+ },
+ {
+  "name": "Alert acknowledgement",
+  "minutes": 14,
+  "target": 15,
+  "actual_s": "14 min",
+  "target_s": "15 min",
+  "met": true
+ },
+ {
+  "name": "Incident declaration",
+  "minutes": 28,
+  "target": 30,
+  "actual_s": "28 min",
+  "target_s": "30 min",
+  "met": true
+ },
+ {
+  "name": "Containment",
+  "minutes": 68,
+  "target": 60,
+  "actual_s": "1 h 08 min",
+  "target_s": "1 h 00 min",
+  "met": false
+ },
+ {
+  "name": "CERT-In initial report",
+  "minutes": 318,
+  "target": 360,
+  "actual_s": "5 h 18 min",
+  "target_s": "6 h 00 min",
+  "met": true
+ },
+ {
+  "name": "Priority services restored (RTO)",
+  "minutes": 3940,
+  "target": 1440,
+  "actual_s": "65 h 40 min",
+  "target_s": "24 h 00 min",
+  "met": false
+ },
+ {
+  "name": "All services restored",
+  "minutes": 6700,
+  "target": 4320,
+  "actual_s": "111 h 40 min",
+  "target_s": "72 h 00 min",
+  "met": false
+ },
+ {
+  "name": "Data-loss window (RPO)",
+  "minutes": 500,
+  "target": 240,
+  "actual_s": "8 h 20 min",
+  "target_s": "4 h 00 min",
+  "met": false
+ }
+]
